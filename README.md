@@ -11,7 +11,7 @@ Matthew Harrison-Trainor, and Caroline Terry. The first page describes
 how ChatGPT was used in the proof and the Lean formalization.
 
 The argument builds on the counterexample of Nathanael Ackerman, Cameron Freer, and Robin Knight (AFK) for
-infinitary logic, showing how to transfer any such counterexample to first-order logic. Our Lean formalization builds on their Lean formalization.
+infinitary logic, showing how to transfer any such counterexample to first-order logic. Our Lean formalization builds on their Lean formalization (updated for Lean 4.36).
 
 - **In the paper**, Theorem 1.1 transfers a counterexample in
   $L_{\omega_1,\omega}$ to a complete first-order theory. We apply it to the
