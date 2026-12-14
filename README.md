@@ -8,7 +8,7 @@ pairwise nonisomorphic countable models. This refutes the Vaught's conjecture.
 
 The paper is ChatGPT output produced by Gabe Conant, James Freitag,
 Matthew Harrison-Trainor, and Caroline Terry. The first page describes
-how ChatGPT was used in the proof and the Lean formalization.
+how ChatGPT was used in the proof and the Lean formalization. A human written version is forthcoming.
 
 The argument builds on the counterexample of Nathanael Ackerman, Cameron Freer, and Robin Knight (AFK) for
 infinitary logic, showing how to transfer any such counterexample to first-order logic. Our Lean formalization builds on their Lean formalization (updated for Lean 4.36).
