@@ -1,0 +1,2029 @@
+{
+  "repositories": {
+    "VaughtConjecture": {
+      "repository": "https://github.com/cameronfreer/vaught-conjecture-counterexample",
+      "commit": "abcfb65"
+    }
+  },
+  "modules": {
+    "AFKBatch.G000132e42d700": {
+      "modified": true,
+      "sha256": "1197bc674dcf913889e42b9badb742de2203f0d32bea187c50796b18dbdcf053",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Extension.TowerExamples",
+          "line": 13,
+          "sha256": "30ca9549dcdca2e201bce70ecfd044074e4251aeb325d8720e8d7a6225aebece"
+        },
+        {
+          "module": "VaughtConjecture.Extension.TwoFaceLiftCounterexample",
+          "line": 311,
+          "sha256": "1cc2da5469ed5aa5f1a12580accec980e4ad91ad7ea5259e34c05af54007fca3"
+        },
+        {
+          "module": "VaughtConjecture.Extension.TwoFaceLiftExists",
+          "line": 1515,
+          "sha256": "6f50c949d390de4f9bc55ab4553d7dccd4f14484d2d7af69d9348793ece73208"
+        }
+      ]
+    },
+    "AFKBatch.G00a8ce34eb7c1": {
+      "modified": true,
+      "sha256": "25437414313aabeae89999774c845646425f0351c0d2ef4d17fc2dc3f717d4f2",
+      "sources": [
+        {
+          "module": "VaughtConjecture.MainTheorem.Assembly",
+          "line": 16,
+          "sha256": "fe25f615fec5975ab7353a9ac9f9ef5f5b99e905b7775a6db998459426c0acb6"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReceivingDomains",
+          "line": 774,
+          "sha256": "e45b8fdc00a839c5689ccc10e947f0c762806d972d36113aa750fcacad007c97"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthExactCarrier",
+          "line": 1231,
+          "sha256": "5bddf464e164213db10f2602d1c8ab12009ebf70bd83020b55952b6a3a164c52"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthReferenceCalibration",
+          "line": 1517,
+          "sha256": "8018b6f6abf399bb7fe947abd5f5694b8575467161aed02b328a71c84eac6158"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableReceiving",
+          "line": 1688,
+          "sha256": "1ec875f4bfe78838e38084c5784ac32eea1a9398cfc7e006bf41ee7622187d89"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecovery",
+          "line": 2485,
+          "sha256": "0a9571d2804beece2c0a9f10202fc5d26f64554b6bebd4b1caf82652b5addeb3"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthStableCarrier",
+          "line": 3048,
+          "sha256": "9d330c9bf9744d8d80360e92be2a2cdbf939039d7294b7f9023d608fdc807f3a"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthRequests",
+          "line": 3259,
+          "sha256": "fd7fe92d36c7f401fe341eb13551f6440cebcc84255f642d5dfad1c7560ac738"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthAdmittedStep",
+          "line": 3479,
+          "sha256": "51c221e8ac474b756f5be95a64b82fe30be7996448f4dde92efe6ee027931179"
+        },
+        {
+          "module": "VaughtConjecture.Extension.CappedDecoder",
+          "line": 3701,
+          "sha256": "6ed7db7e5cfa32532b0bac9c5e96a3a4736a8e9a29dddd2ceecabf632583bbc4"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthRelativeLift",
+          "line": 3947,
+          "sha256": "33b4e7ce55fbdd15c36ba09529dbde227ea1f8ffd5b9fa506c921228dc881bc6"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthRelativeLiftCases",
+          "line": 4335,
+          "sha256": "b35e95fcd362d95c0e951a872b5259efd77e8907a18273d1bc7132c09fe10d30"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthControllerRecovery",
+          "line": 4730,
+          "sha256": "7ff52f81b925a8eb36355c30e752eb0dc52e8ec306cd34c86a4ec22d643c21ef"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthRecognition",
+          "line": 5170,
+          "sha256": "aa5657b05ca1ade1325b67c2d17aaa501ed0b54676988ffd94d0a1ff1057a1ae"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthStableRelativeLift",
+          "line": 5438,
+          "sha256": "0e749b0d4d7f43f736dff9157ddaa4f3ab48b7dc55d235f4a9d1dd148d2321d2"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedCompletion",
+          "line": 5731,
+          "sha256": "2a2cabbde861826c9e2edb69deeee793de5bc28b8cb875b63ed173a771688d9b"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedGradeLevel",
+          "line": 6207,
+          "sha256": "a65ec2aa8094a13a7c8121b9fb93bc12391895f69695ebee3195dfa99588d412"
+        },
+        {
+          "module": "VaughtConjecture.Extension.FaceGluing",
+          "line": 6435,
+          "sha256": "844fcacbb09bcf8703306fa64f200fc697c60cc2a891b7408ea905057846a80e"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedGradeStateStep",
+          "line": 6641,
+          "sha256": "d362649f00481358b42255b6584212f185001b5f1b07011437b902490b371d95"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedLevel",
+          "line": 7072,
+          "sha256": "0d02284f6d82bd05592ae018a62912856134a3661debfbe44cd04cdebcee0eb7"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedLevelGrades",
+          "line": 7707,
+          "sha256": "f75635a120165fcfdac4038e0440d08cb6792d9edd477c06e57191d009aca4a4"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedLevelControl",
+          "line": 7873,
+          "sha256": "fcc753a8c360b8ab1d65609015091e2d62ec7c9769367bd1e8be039f95bc9608"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedLevelMirror",
+          "line": 8146,
+          "sha256": "014c863bf98b57fa4d06c7d333d3f84a9096a8c04a78b523a345f03d63cd8a36"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ApexCompletionReading",
+          "line": 8414,
+          "sha256": "9bbb002c037e71ccaf23ebd9d4ec179fd046cadd017b7eb298237fa2d6a2f6fe"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthLadderRecognition",
+          "line": 8709,
+          "sha256": "b4b87845a30672c77b0809290031ecb3e790cfabb1bee8975353368b98632a17"
+        },
+        {
+          "module": "VaughtConjecture.Stage.CapGrade",
+          "line": 8955,
+          "sha256": "2e474239727cbef6dfd1c2ebd28612b5a9277f368b5d6ce822464aad3a0fcec8"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.TopGradeTruncation",
+          "line": 9103,
+          "sha256": "b793f9bbc9ec6d1c8dee6b3f580dd68b9b3ba40d7ce4009ec1b4b3241482b14b"
+        },
+        {
+          "module": "VaughtConjecture.Extension.TiedApex",
+          "line": 9173,
+          "sha256": "141ae4018f96befdff1273792309e1ce686333e74ef7344ad707ebd6665e6907"
+        },
+        {
+          "module": "VaughtConjecture.Extension.ForcingDonors",
+          "line": 9480,
+          "sha256": "e2c30e3383f1a766dd2c74c121fb38b450dfab4083b027856eba959b2b713216"
+        },
+        {
+          "module": "VaughtConjecture.Extension.PartBelowFullGrade",
+          "line": 9843,
+          "sha256": "7044a9c4ca6ee1e47e5b0406a562a2fea8c99b9f55df645e222c3904ad209e26"
+        },
+        {
+          "module": "VaughtConjecture.Extension.ForcingDonorsCoatom",
+          "line": 10036,
+          "sha256": "0a622fc696ff706d7f9d5732095613e454a27aad44580c28b657ed17f05ac5d4"
+        },
+        {
+          "module": "VaughtConjecture.Extension.PrescribedFullRows",
+          "line": 10452,
+          "sha256": "b7ef6896c8054ce918012371137c22fbd7e45a8c7d031ea9f7783bf48aba04e4"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.AllCarriers",
+          "line": 10896,
+          "sha256": "ab5064237ef211f25e7dba8ce1b396a17b46da7d879e32e4c8eb3c1196136b42"
+        },
+        {
+          "module": "VaughtConjecture.Realization.Partial",
+          "line": 11363,
+          "sha256": "d89dd7d508e8b7c434eb155e518cf737da8b59680b32409082c57f1d42eed640"
+        }
+      ]
+    },
+    "AFKBatch.G145c172bfe096": {
+      "modified": true,
+      "sha256": "5f10c3462f8abd83d5a3a6d0fa8aa5056d5c8770702a199a11ac7d6b6dd7a0b6",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Extension.Apex",
+          "line": 15,
+          "sha256": "799e67ae808ef683f84318998bcf23925960c20659c6ac7ee06d8090080e079d"
+        },
+        {
+          "module": "VaughtConjecture.Geometry.IntervalPlan",
+          "line": 949,
+          "sha256": "8a3c3e69a068ffd49e68502b2ac10fa4313c939cdc384126f24cd10137856a5d"
+        },
+        {
+          "module": "VaughtConjecture.Extension.PinnedExtension",
+          "line": 1099,
+          "sha256": "eca180911ada520c897cb04ec2133b5a286a9e585dd9617312b0ef039dbff497"
+        },
+        {
+          "module": "VaughtConjecture.Extension.CoatomAmalgam",
+          "line": 1561,
+          "sha256": "d2dbec15e5982848eadb183ed37575a0f9ed660d5d95a211922285b77b24f24a"
+        },
+        {
+          "module": "VaughtConjecture.Extension.Seed",
+          "line": 1998,
+          "sha256": "118bfe9b20c3800efa4dee2a8b2d23fa363e8b77dd1d46ca182a49c333efb048"
+        },
+        {
+          "module": "VaughtConjecture.Extension.CompletionBelowFullGrade",
+          "line": 2162,
+          "sha256": "55311e1009edaf871bc8e7df3c2bf653c89fa06ef85a95eec89829895cf394c8"
+        },
+        {
+          "module": "VaughtConjecture.Extension.NormalForm",
+          "line": 2481,
+          "sha256": "4c0777a26f36b19d0f5dcff3eccbab99c23564b3188a8ffc471b8dc715e15d75"
+        },
+        {
+          "module": "VaughtConjecture.Extension.GradeCut",
+          "line": 2635,
+          "sha256": "76e1059fd5fb2ceca972504beea0a5f7986d179ab544c5bd7d7ddfe2b11a3f8e"
+        },
+        {
+          "module": "VaughtConjecture.Extension.SourcePrefix",
+          "line": 2923,
+          "sha256": "b34c937d4495fae5477f4bacc7eeb990ea6d894f76ca03964134ba98371da5c5"
+        },
+        {
+          "module": "VaughtConjecture.Extension.Restoration",
+          "line": 3210,
+          "sha256": "40c1811f098f1e4b85fc4e4ebb98e9772a781a0042ebb88af6defe867a41a1cd"
+        },
+        {
+          "module": "VaughtConjecture.Extension.CanonicalCode",
+          "line": 3580,
+          "sha256": "86ff1b6f884dbb1592341c5cf2d3b9fd457479f3716105989b9dfbb068610715"
+        },
+        {
+          "module": "VaughtConjecture.Extension.OrbitCode",
+          "line": 4279,
+          "sha256": "c67a666ffc75882447c63d5a05415ce22dfb10c4a0b880a925ac61108ec2bebe"
+        },
+        {
+          "module": "VaughtConjecture.Extension.UpperDecoderAt",
+          "line": 5674,
+          "sha256": "24c9b6329b6ac9eafc42a807e956b476c3ac575a00cb0752cfba722e8e235c48"
+        }
+      ]
+    },
+    "AFKBatch.G2021fa9b6b506": {
+      "modified": true,
+      "sha256": "ba8e5ba80c3fdcb9ca8e9fe4e91989731010b39b0708eb4f54fca513614b04f6",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Extension.OwnerAlignment",
+          "line": 11,
+          "sha256": "bacc5774dc006eecf1997e9d1c70647d2e4e00aa429c1eb5cc5005e90018c7c5"
+        },
+        {
+          "module": "VaughtConjecture.Extension.AlignedEncoding",
+          "line": 600,
+          "sha256": "b9b9026b1a49e7e0503a33cc4198899809eba5fe56fafe097f5e4139160e5943"
+        },
+        {
+          "module": "VaughtConjecture.Extension.OwnerCappedLift",
+          "line": 1152,
+          "sha256": "c38c8f7a80a0ff8e958d1c3f921fa5e36b10a53920c9f23176426f5a956bca31"
+        },
+        {
+          "module": "VaughtConjecture.Extension.FieldLayer",
+          "line": 1770,
+          "sha256": "570c45fe40d9ab88bf451eae8cf7eb2cd899dac6eb0d5706cf0f543c5dece83e"
+        },
+        {
+          "module": "VaughtConjecture.Label.BlockReading",
+          "line": 2805,
+          "sha256": "c4edbaf2a2c2e797c761fe8f1eeaa8eb10bd1d6a3938fa253a1914d841cb382a"
+        },
+        {
+          "module": "VaughtConjecture.Label.FieldLadder",
+          "line": 3025,
+          "sha256": "98dc2092ae9d2f0b5527bb30300e9350df80988599f9bb36743ffd3b649db402"
+        },
+        {
+          "module": "VaughtConjecture.Extension.LadderBase",
+          "line": 3626,
+          "sha256": "f66c473ca270292cd5efb93045dfcf2200d96b84195530a082eca7ce8db97720"
+        },
+        {
+          "module": "VaughtConjecture.Label.GradeOneInterpolation",
+          "line": 4048,
+          "sha256": "09cafcdacc044d6ef808b1da5e4ac7f3a808b3690906d14a931eccb0d70f7638"
+        },
+        {
+          "module": "VaughtConjecture.Extension.LadderRanks",
+          "line": 4213,
+          "sha256": "649ba0eace89895998459d8f1b87809fefa02531058befa3a212e2cafa745bf6"
+        },
+        {
+          "module": "VaughtConjecture.Extension.LadderMembers",
+          "line": 4377,
+          "sha256": "fd8c17fd152e2c50ee41d818ff4393f49b260e84c24045ba1011ab4fd5af390c"
+        },
+        {
+          "module": "VaughtConjecture.Extension.LadderRendering",
+          "line": 4682,
+          "sha256": "646269860ecac0f476d95ebda213d300bf2ece1ab6bc62f5189bb2e29c6680eb"
+        },
+        {
+          "module": "VaughtConjecture.Extension.LadderLift",
+          "line": 4955,
+          "sha256": "310b9640262c8ae2e1f34340606eb83ec51e436e1027795291851d43054727af"
+        },
+        {
+          "module": "VaughtConjecture.Extension.LadderGlue",
+          "line": 5221,
+          "sha256": "a2a8caa3893f53d2e68e20b563cb6cc83f2f9d5d196f37adf05b8f426dca041b"
+        },
+        {
+          "module": "VaughtConjecture.Extension.LadderSeedBase",
+          "line": 5629,
+          "sha256": "a81971231502d6fa7ece43b4f134f114d037f516dd93b92f5f29c1811e1a782c"
+        },
+        {
+          "module": "VaughtConjecture.Extension.LadderStates",
+          "line": 5721,
+          "sha256": "2f49ae7a1f83b4eccbbb1fb6921e264d905ec7bb1d73d32df7d2ab779599b347"
+        },
+        {
+          "module": "VaughtConjecture.Extension.CatalogueLayer",
+          "line": 6010,
+          "sha256": "951191e1d3aa0e148b3e782ec08739c9c950ac7d676c50ba3673b170cddc15ac"
+        },
+        {
+          "module": "VaughtConjecture.Extension.LayerTower",
+          "line": 6198,
+          "sha256": "34d1268c774bdc5c019d7e67ebe5d8a51f1c10e9d25cc57527f2f0fbccf11f64"
+        },
+        {
+          "module": "VaughtConjecture.Extension.BaseLadderTower",
+          "line": 6598,
+          "sha256": "48dcd7a5916a9bd60baaa834f660523bd322585f1ba99d47c602e6722ea4a451"
+        }
+      ]
+    },
+    "AFKBatch.G2fbf0719f4b32": {
+      "modified": true,
+      "sha256": "99650708314886798a5c6ea5ee80ffab4abe28381e1d5082d4db5d332e7143ac",
+      "sources": [
+        {
+          "module": "VaughtConjecture.MainTheorem.GrowthAdmittedCarrier",
+          "line": 18,
+          "sha256": "54cab68cfe93a5a916047b23e49082640fb664e7f9a5ff428149195a4a1450b2"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.GrowthStableLadder",
+          "line": 332,
+          "sha256": "aacb0bb136c65b54f7a844ee7ac64afbbfbbba1d3b1b6bc041414d8387001b02"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.LevelExtendingLabel",
+          "line": 533,
+          "sha256": "97b9a80dd5d6cc6d3fb4f518887edcc21ac0d1ad28cc760817e89cf5ddf7bba0"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.LevelCarrierContract",
+          "line": 851,
+          "sha256": "bdc23cf77c5dd2ac77413a11de20f5a6518872dbe44ea9b496f8fd73e6954ad4"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryFullCap",
+          "line": 971,
+          "sha256": "f4bc6a3bc5c18cf63ff0fe9b18460879e08816f609cc6b7fef565a6539724b52"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryCapRow",
+          "line": 1361,
+          "sha256": "16c9813cf7eb5ab10e64c511d9e1f22bd94da273185de6767c1680fdd8ce7ace"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryCoatom",
+          "line": 1653,
+          "sha256": "3dc655520149f0fe0f6b5e1b9c601ee5acb9ff6ecf9efd0e6668c2c2151e9d0d"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.CutoffStableRecovery",
+          "line": 1876,
+          "sha256": "9339e533c6ac8aec86918dc19817d3dbf437104b045b43e22f0499074113fbd9"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapCoatomRelabel",
+          "line": 2192,
+          "sha256": "1e4bca9f8544a5432ae37213d3d1bb83266ffe479573f0fed93d33ac45697056"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReceivingDetermination",
+          "line": 2264,
+          "sha256": "41e170b9891d412c25f8c3d1568df9167443a0adadb62d73d317ffc63d5a6c06"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.CoatomDetermination",
+          "line": 2386,
+          "sha256": "c79b5a355414ce7b26d969b8383c6c7dd24c109f00bc9487342897f73fa1145b"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.CutoffCoatomRelabel",
+          "line": 2741,
+          "sha256": "d2a73eb26b34afa24c56fb37b62c1622efdc685f293623495eff870b99987a8f"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.GrowthRelabel",
+          "line": 2955,
+          "sha256": "f82ffa66147309258be1816c8d2ef66133a005d8a11db3e996086bd75121f86c"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.GrowthRelabelRequests",
+          "line": 3256,
+          "sha256": "a640c49f27df8f7a92e8da92308314656dc4fad100595cf9909cb7d5152793b4"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.GrowthRelabelInputs",
+          "line": 3456,
+          "sha256": "6ef9936a48e79a4fbac1e0e9498332ae547014837e9884300b71ff52e75465a0"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.GrowthRelabelLadder",
+          "line": 3652,
+          "sha256": "a31cc1c80a3fcb39e193dcb33e605ab5ebd0ab11aa04811183b15782477914cf"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.GrowthRelabelStable",
+          "line": 3992,
+          "sha256": "b0d4733b67d818a5ea9694a7a6d34a54966713c9ac84635c5f264df3edc391d6"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowProfile",
+          "line": 4080,
+          "sha256": "93c00d6bf88c79181070a319c0e7a0aba84cf49b6dfcf71e28243b076b33f7b1"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowTower",
+          "line": 4387,
+          "sha256": "d2cea87072d2e5cc69a6d91b4d82c7ee0cd841b119acee545016f639bdb6b333"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowTowerLevel",
+          "line": 4645,
+          "sha256": "3ce629c6efdbb2ba9e105446117ff1d6b86ea035b4033a6420a141ce5132407e"
+        },
+        {
+          "module": "VaughtConjecture.Extension.AdmittedFieldLayer",
+          "line": 4900,
+          "sha256": "b4212575ac4475e6f4aee68007a1323bb518d70d59dc575bfe4951e2f608cc43"
+        },
+        {
+          "module": "VaughtConjecture.Extension.LevelOn",
+          "line": 5176,
+          "sha256": "a9254411254e82bc10275f46f413a9897fc8e29a31f1bd0c0fe39089d9169dae"
+        },
+        {
+          "module": "VaughtConjecture.Extension.Admission",
+          "line": 5374,
+          "sha256": "ee9da7d76bf1fb633d181f89b086b33182a5626c71c7b481f82b2017aa56624e"
+        },
+        {
+          "module": "VaughtConjecture.Extension.AdmittedLift",
+          "line": 5997,
+          "sha256": "92b49e2fe7b5de2cafbb943847835e44196cf607857ef487397864b73e5c6720"
+        },
+        {
+          "module": "VaughtConjecture.Extension.AdmittedCompletion",
+          "line": 6435,
+          "sha256": "67476cd017a6689821b0adb104f4030a0200094ba37836cae39792b93d9788cb"
+        },
+        {
+          "module": "VaughtConjecture.Extension.AdmittedTower",
+          "line": 6692,
+          "sha256": "2092b62a072fb085738dbb4d0e0f2e936ca064621babae07fa1dde07be78a0b0"
+        },
+        {
+          "module": "VaughtConjecture.Extension.RowCompletionZero",
+          "line": 7042,
+          "sha256": "2294bf1ac2176574e8fcb295aeecb8c669842bc791c4d330601325654f02a2fe"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowDisplayTower",
+          "line": 7302,
+          "sha256": "225efafaf2ec7f3f8b4cae3091e9bc66f8c3aff64c0a4853e6584efb8cac0216"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapContext",
+          "line": 7675,
+          "sha256": "002d2d077979377de10d6192b704f2963f7ca69df9be91b12bfac0a2de4269e3"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowDisplay",
+          "line": 8476,
+          "sha256": "c234cde986ab25caa5fa84d2a63cd3941907be97da04442aff9742d0103ad5ac"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowLayer",
+          "line": 8986,
+          "sha256": "ff871b8dc70728359c234df1d619d521b3e9889bd6bdcdcedbdc5c05ef834728"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowLayerScheme",
+          "line": 9163,
+          "sha256": "58b67b87497a615ae8c8e6393395662f871dd6844c89e623f11883b81b13d45e"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowExtension",
+          "line": 9507,
+          "sha256": "fb8dba6b2c686bc8a4ea235ad6bde5786a4eafac5c69d0f01a4f1fd5d7a712eb"
+        },
+        {
+          "module": "VaughtConjecture.Extension.AdmittedFieldLayerCells",
+          "line": 10115,
+          "sha256": "faa09733be2cd9a0a31d1f36751ba38ba43d4a3cea63dc331769a4d04f2b67d9"
+        },
+        {
+          "module": "VaughtConjecture.Extension.AdmittedFieldLayerLift",
+          "line": 10167,
+          "sha256": "48ed039e6a24aa4046907528f43948e263112529fe11b3944459b7b671df9717"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapAdmittedEngine",
+          "line": 10503,
+          "sha256": "e803c701e363c5292e8ab79f2b0fe56b309a3670e79daeb1e6c618d4a00bf738"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapDetermination",
+          "line": 10702,
+          "sha256": "4b8215d0b17a10cf777d7f4f9b406ff73cc34e9d82a6f5481831d8f2d7b91c39"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapSeparatedInstance",
+          "line": 11049,
+          "sha256": "a23f2266a6545b22ec6cfb959ba08ded60e468746a8c3f5eb9a645fbab635172"
+        }
+      ]
+    },
+    "AFKBatch.G348036b02106f": {
+      "modified": true,
+      "sha256": "05ec36f27ca67768963e117b7370a5fe1c49339bb11bbbcd790dd07eeafd19e8",
+      "sources": [
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedGradeRankMember",
+          "line": 21,
+          "sha256": "1c6629c999f2036a9da2837b7fd74025b3a956570af6953223bc41ec46ce4f71"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedLevelRecovery",
+          "line": 306,
+          "sha256": "c4a6229afd424b1c03785bc47ed00d8d5dd0533fe3d5fe494b7bd2505151ae0c"
+        },
+        {
+          "module": "VaughtConjecture.Extension.HeightSetTie",
+          "line": 508,
+          "sha256": "aa2168db2254d65cde0f5f123e284868b267e111cbd3b947902cfda2ac6f0698"
+        },
+        {
+          "module": "VaughtConjecture.Extension.LowerRestriction",
+          "line": 984,
+          "sha256": "46def40280b13b27f1cb8764c19fe0b651b1b4bb780519a34806bf5430eb5404"
+        },
+        {
+          "module": "VaughtConjecture.Extension.SeedAttachment",
+          "line": 1095,
+          "sha256": "18a014ddf49729bbca2350cc886862752440f659142b2525bf99d645006e9e28"
+        },
+        {
+          "module": "VaughtConjecture.Extension.AttachmentLadderTower",
+          "line": 1413,
+          "sha256": "f167662ee963d9fc2142553c445260d762dc5827147716302f6d34410ec86a51"
+        },
+        {
+          "module": "VaughtConjecture.Extension.CellMirror",
+          "line": 1464,
+          "sha256": "0e3929b05873f0494c0043ca2b19912516a64f8f8dbd1032f9cb6a9c16fb99d2"
+        },
+        {
+          "module": "VaughtConjecture.Extension.MirrorScheme",
+          "line": 1626,
+          "sha256": "16b22bceb6fbfc29d699afac9debded9ad0b632ffaac480597022dda03935226"
+        },
+        {
+          "module": "VaughtConjecture.Extension.AttachmentMirror",
+          "line": 1907,
+          "sha256": "bc50fa80a4e3f72b0f67ed3a102bd4c334072475e803a78285d649ebd51d9933"
+        },
+        {
+          "module": "VaughtConjecture.Realization.Expansion",
+          "line": 2295,
+          "sha256": "6292220ac8c1db8194263ee1681f6eaea23c39a49558df385f63b6f094a4ccce"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.ExactAge",
+          "line": 2834,
+          "sha256": "f2179e413c536ead0719f17420ab75626a4ff35f7f4f0a7eab58244b40d35f8f"
+        },
+        {
+          "module": "VaughtConjecture.Stage.Cap",
+          "line": 3369,
+          "sha256": "d16e1ec08d6b52424e0dcd62784aaa5739e244f109d8a41b656f1c5dda93ee29"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.Terminal",
+          "line": 3680,
+          "sha256": "3184068fe7ffcbfea419fb112ba1c895a7fbb653186aeda839392b0b03c729ea"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.Comparison",
+          "line": 4118,
+          "sha256": "de3e0e03fcb1a47b5c6466b49c1b04688d8ae68590963cf7b67b9073b067b6d2"
+        },
+        {
+          "module": "VaughtConjecture.Realization.Receiving",
+          "line": 4527,
+          "sha256": "e7c1477825d14d10191b82347542800f3d7afb6c7721524c90643bbee1d0f1ea"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.ExactReceiving",
+          "line": 4815,
+          "sha256": "89e845117ddf8db5b4e23d6f3228c68f60eb19a4f26ca99eb1cc6f7ab21ed3f2"
+        },
+        {
+          "module": "VaughtConjecture.Realization.BlockStages",
+          "line": 5416,
+          "sha256": "59dd69d1883888d143cb1d79ac5a94760e93db2cc69143d434465d528ffcf978"
+        },
+        {
+          "module": "VaughtConjecture.Stage.Threshold",
+          "line": 5639,
+          "sha256": "d5916638a5b5ff6a434ef4bdea84d0d1e56e6d291e587b1e35cd792c5fcda06e"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.Normalization",
+          "line": 6309,
+          "sha256": "604cf5b197192a33eab83331939a827e8c532b8d31460247d0562ef350c74b63"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.Hollow",
+          "line": 6619,
+          "sha256": "de403ed4627f326804f22db40b5219ff52f20c831b4884402e81cfc45e5d71a4"
+        },
+        {
+          "module": "VaughtConjecture.Realization.CapToModel",
+          "line": 6998,
+          "sha256": "421eb82ddadb80af30fb0b4f13af3248cfc9dbbded4337ad7ee1b22fa0d54bd6"
+        },
+        {
+          "module": "VaughtConjecture.Extension.Gate",
+          "line": 7210,
+          "sha256": "de4a92f674277c5073ccbddb92935bded56feb6f2ecc63a4807ec8a985e6f0f8"
+        },
+        {
+          "module": "VaughtConjecture.Extension.GatedExtension",
+          "line": 7958,
+          "sha256": "2c455839db3d2f9da8a5884216c5b5c104abc00c6b1913150ab5de117ddf0411"
+        },
+        {
+          "module": "VaughtConjecture.Realization.PrivateContext",
+          "line": 8871,
+          "sha256": "c575875dcaa1becfcd455d9463f27a1708464b7e3f0f8a493923f399a09ae674"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.AnchoredDetermination",
+          "line": 9155,
+          "sha256": "0d3bb70d1aff2e605263059df61bbe83e0032d62c3bfe97a946cdf24748ec11d"
+        },
+        {
+          "module": "VaughtConjecture.Extension.FamilyCofaces",
+          "line": 9613,
+          "sha256": "bbb61451ecd48cab18c1aa9fdb95f405ed6b0e99cc4a80765e2732098f095696"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.ExactReceivingExamples",
+          "line": 9934,
+          "sha256": "dde5b8bcebd3168b90c5ccaf20ff4dbbcb851e338e8b2d9c0199a22b4a2aab76"
+        },
+        {
+          "module": "VaughtConjecture.Extension.UnionFillCounterexample",
+          "line": 10092,
+          "sha256": "c5991de12a8cf576dbe92a6f2f4d11323b35cffd1aaa37c84a73f59f509c8182"
+        },
+        {
+          "module": "VaughtConjecture.Extension.GatedExtensionCounterexample",
+          "line": 10951,
+          "sha256": "81768bcc7c4dc0c848976c9635a97a691b9c773b3e70d3ce66b19cee3506d3e4"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.AnchoredDeterminationCounterexample",
+          "line": 11877,
+          "sha256": "6d59aa0b6d93867ca52dc7f69e6548ad5ef8887ac5f466ec859dd3f964b06ee6"
+        }
+      ]
+    },
+    "AFKBatch.G3b71da7504669": {
+      "modified": true,
+      "sha256": "b7b8dc0b2adf0e3f64b4370b5625ffbc843d1d92f514cfa0349dcd5225adeb30",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Extension.WitnessAlgebra",
+          "line": 9,
+          "sha256": "3bfca2bf1eb255710af08a09c125922175f561cbdb877e26e867670a82ad8985"
+        },
+        {
+          "module": "VaughtConjecture.Extension.CapTransport",
+          "line": 481,
+          "sha256": "d9f93b5fadd9e7f1f7055055d9ce4850c3b50792211564ce7644c5fa60be4446"
+        }
+      ]
+    },
+    "AFKBatch.G6501b5f622da2": {
+      "modified": true,
+      "sha256": "0faae775bdb0adfb5f829a1b2e7362614db4b323cf11736417d2bc6ac6398b41",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryAdmittedSelfSeed",
+          "line": 15,
+          "sha256": "c565112679b160e9377fe81aad1d9915c0f3118ac854d037eb1ff47d6b99d0a0"
+        },
+        {
+          "module": "VaughtConjecture.Extension.CapRequests",
+          "line": 689,
+          "sha256": "ee80a6a65f8938e57812bad855598caa1c2aa0b2e50a433d367d3bbbf7849cce"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryAdmittedLiveCell",
+          "line": 1221,
+          "sha256": "da185c2a3169ef4e6f365a9cc7f871ce9c052611b6e121232ce4394060296080"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryAdmittedMarker",
+          "line": 1655,
+          "sha256": "b52bc7ceb59ad5b52408f0a6fcb1d3b2c8503c60225088687e2922366aacf843"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoverySeparateMarker",
+          "line": 2512,
+          "sha256": "57abc0d660cc3e6cf43e75422ceb253f4cc6435061269585945a1fda740f075e"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryMarkedApex",
+          "line": 3325,
+          "sha256": "f204b81cf64c944a4e4e5e6b7958db3cf619f6f0fcc04a515e07a225a2589375"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryDonorMarked",
+          "line": 3871,
+          "sha256": "c4225d3c3b794c44d6472341e0f134efe5582b978334b4ac5c973e31803136f6"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryDonorApex",
+          "line": 4933,
+          "sha256": "d4ccce1fc2b5b90625f3a1371f61f6777206f5efe8962f07f8391e093b6ced35"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryDonorInstance",
+          "line": 5343,
+          "sha256": "a16d1652acb29db5badc2d85db24d881ef9b6e228c4a8f87a28aca0fef1cbc8e"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryDonorBlock",
+          "line": 5583,
+          "sha256": "0c0b1e8d95de2ba95b4cd5d048439827d2b2788ae0638e3f8880b7846de20711"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryDonorLive",
+          "line": 6391,
+          "sha256": "f366e4f58380d1a0e3e9d6a8d0ab59311c15f2bbb00216236bbdd0f6bf949d56"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.H2Engine",
+          "line": 7069,
+          "sha256": "bdf84feaf74021a1ff6881a6ad9b48e61a7b2790b9901a7ec655bc70f944ae7a"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.TwoCoatomLift",
+          "line": 7579,
+          "sha256": "58c238b26071e88955c7a5170e6811a7877ccd1dbff46d23f814c0172860853b"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.H2Two",
+          "line": 7964,
+          "sha256": "1ccc91700d44c9659b58405e58e5b0824c81cb939e1010898fc57d1e1b8d2e60"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.H2General",
+          "line": 8232,
+          "sha256": "a4bf0b0636025f9f5f34266826ded4097a05de2997efc60e3adfdae884e2f7ac"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.H2GeneralRaise",
+          "line": 8531,
+          "sha256": "c8b322facecdf3feffd448279c6c48af2fc7903fa8d7159c3865324d415dec0a"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowGapRaise",
+          "line": 8750,
+          "sha256": "d461d495242aa258a137842fecee5176031dd772e3aa036d2a1757fc35a96428"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowLowering",
+          "line": 9324,
+          "sha256": "c3424fa3d9136e7da2e2325a77bf2fdc18cd9c4f4837ca83b5c9846df2186f0c"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowStep",
+          "line": 9932,
+          "sha256": "86e08c9667316b16caa343d81a384a930cc4e6411d304ba0ed0ca289c235d25f"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.H2One",
+          "line": 10778,
+          "sha256": "57bb57eba59bf627170d871cc5a3d59ff0d4b73030f661bc21289a9990b50ece"
+        }
+      ]
+    },
+    "AFKBatch.G6559a69895415": {
+      "modified": true,
+      "sha256": "9fa0d337e7c53d5c857cb3ad9f0dca35bab4e810070e58eb08750c855ad03362",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapSeparationObstruction",
+          "line": 13,
+          "sha256": "b4bf0e35d3dca8ea80d0382e970fe7db0f9173e26af2a5ef90f844c6e4a8b962"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapLowProvision",
+          "line": 506,
+          "sha256": "baf5a5c27183241e76a9b5535b0c187b4d23daecd95035c316e35125ecd7ca78"
+        },
+        {
+          "module": "VaughtConjecture.Extension.MarkedCatalogue",
+          "line": 997,
+          "sha256": "7180242bb064d337607cd190cf796115a77a39122af348e451aa617481e54042"
+        },
+        {
+          "module": "VaughtConjecture.Extension.OrderedLayerStep",
+          "line": 1849,
+          "sha256": "7c0e0ae38b9eb176018cf70a579d4f191b4b413e5b7b995ba7e9dc73a8b4e16d"
+        },
+        {
+          "module": "VaughtConjecture.Extension.OrderedLayerTop",
+          "line": 2651,
+          "sha256": "1dad2efaed9a858e025f1e4c5508ede5cb2cf3426de0428f43c735b3c8f96f07"
+        }
+      ]
+    },
+    "AFKBatch.G6f38a7d00cc6d": {
+      "modified": true,
+      "sha256": "bd83a89d8799ddedbe1ea99f404b07f9b7aebf2275b7363b9ef0be8d5ad18fd1",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapMixedSeed",
+          "line": 12,
+          "sha256": "2e8f41bf916f6e2042a11fa0b4f5616c9299f7a83a5d7dc8e0e74d36ded5bc69"
+        },
+        {
+          "module": "VaughtConjecture.Expansion.BlockResidualLosses",
+          "line": 401,
+          "sha256": "01bbb3c7446714b33cd1c7fb289316eba2119906fbe2394aace0cc8bff0902da"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapReading",
+          "line": 614,
+          "sha256": "3d6ec5511c5034a9f2b2292f984ff9aad7d647764eab5ebdb0fb6aa3b92b26cc"
+        }
+      ]
+    },
+    "AFKBatch.G99a568bc99f5b": {
+      "modified": true,
+      "sha256": "fe30416b5eba367ff1fa2179389d194922158cd866a785570422f697981a7ede",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapFieldUniversal",
+          "line": 17,
+          "sha256": "b17794cd3e2484555fc82f884bbf74a80d488aeb2e984e82e6b241a37c2f9996"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapFieldCellObstruction",
+          "line": 729,
+          "sha256": "0fc6de5e59e1f1cbf099b8f8a334b28a1169f7635784e72cc6b4f87e5bb63550"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapFieldFace",
+          "line": 825,
+          "sha256": "5fc4287c92a794bced62f494bc6dd8ddf21858554286819549c6bb2eea4636d5"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.H2ArityOne",
+          "line": 1068,
+          "sha256": "979eb45818f0b9ea81bd70b6aed4326f27d18dced212dec42726724a9445b951"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.H2Collapse",
+          "line": 1584,
+          "sha256": "2f921bc236296f0e5bb3e3fd6ee64465c021acce89f0929649af86894c371498"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryProfileObstruction",
+          "line": 2063,
+          "sha256": "409ef4c2b752e58b42fbacb2a5ca96ccf71eb66fed9e493e730aecabba742b88"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryMarkedGate",
+          "line": 2240,
+          "sha256": "0e2dce69eea9848b9e14f47cf577001f74237cb6a9883a9ff56a5e02cf3d347c"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryGatedReading",
+          "line": 2393,
+          "sha256": "32d306cbebaa266a60aedf1bbe4a07e6805b88c8243f015ab0ecbf95bcb96dc3"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryDoubledGate",
+          "line": 3224,
+          "sha256": "6a8eb8bdd7b8ac65da900b7b7fd94fab4a0c9e1bb3450a3a30b98651e2c65e12"
+        },
+        {
+          "module": "VaughtConjecture.Extension.GatedExtensionRequests",
+          "line": 4077,
+          "sha256": "3d0bb02b87b71f731289b9cee513da9606a8cac4d16fc8cc896cbc4f7cbc2eaa"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryCapCorrectness",
+          "line": 4161,
+          "sha256": "cb7af3bacf5d438d6b03d27c6c4ae620fcab7437a865836949a139f6e1f4af72"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryAdmittedLift",
+          "line": 4440,
+          "sha256": "526e8ca07f08aba68970d97d4e9f06e6f5cfdf563d58e8262567341d548b913d"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryAdmittedLayerP",
+          "line": 4602,
+          "sha256": "55839541e81a3fd64a5e06e4cb095659af888635119a9b9eacb8b331fdc63978"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.StableRecoveryAdmittedBountiful",
+          "line": 4939,
+          "sha256": "e53a4d1d36657ef5742aba14fb2503aeed813e31847bf855a90abdc20c59d5cf"
+        },
+        {
+          "module": "VaughtConjecture.Extension.CoupledGatedExtensionCounterexample",
+          "line": 5561,
+          "sha256": "acc3c27fd926a1c15ef862f5ecd4f8eb055b1e3c1514dd1059d6fdd76d058bab"
+        }
+      ]
+    },
+    "AFKBatch.G9f2121f25062a": {
+      "modified": true,
+      "sha256": "656950edaa03b7d6a6a78846ce619d460f2285f18a2d11fd6b628fb63da13d4c",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapTwistedDonor",
+          "line": 12,
+          "sha256": "9aab7b61a195566114a338600b364096ad584505425deafa344339f3285e29f0"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapTwistedEntry",
+          "line": 419,
+          "sha256": "accfa370fd52a5c2337b5f225a1941df352abafeb0c434c042a89347d9c8f3b6"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapAdmittedSeed",
+          "line": 1241,
+          "sha256": "8afc7142acf95268bacee7ab8e944ecac4349377e9981c0cebc1c4e890eea65e"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapAdmittedCoface",
+          "line": 2035,
+          "sha256": "6ded84b611c3159e80d4ffb54b5ed5b89dc20053300066ab31b2911e624c192d"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapAdmittedDetermination",
+          "line": 2445,
+          "sha256": "e3051a5071daa2607eab564ba045e3aedbdaa2ce65c124431a1aa36c95df1da9"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapOwnerPartnerObstruction",
+          "line": 2747,
+          "sha256": "2ba72e5c356d7682d3572695233d7e679b970503bebcade13ed132f118bcdee3"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapFieldAdmission",
+          "line": 3313,
+          "sha256": "47deb3fee2f99e81ce5812c2a2a611be83cf78264e8268067b8a133bab524f81"
+        }
+      ]
+    },
+    "AFKBatch.G9f744b0346994": {
+      "modified": true,
+      "sha256": "9f1583bee0a4f0c98d069eb6fe3ddcb8924e203cbe8eba015c798dbaf68ae0e0",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Extension.CaseSplitCounterexample",
+          "line": 15,
+          "sha256": "e28d678c6a7bababc0931af36ce725075ae481db22bd91dc9b4d8cecf2af9784"
+        },
+        {
+          "module": "VaughtConjecture.Extension.TwoFaceLiftExistsCounterexample",
+          "line": 1249,
+          "sha256": "da65ebd4419d16eac5848b50de8e45e8058138dc5f7045e1e2c1dc5212123952"
+        },
+        {
+          "module": "VaughtConjecture.Extension.ProfileCatalogue",
+          "line": 2717,
+          "sha256": "89557207e1404a15c3f27a80cb755458059b999e856a601e11a11c02f23dc26d"
+        },
+        {
+          "module": "VaughtConjecture.Extension.ProfileScheme",
+          "line": 3986,
+          "sha256": "33453a20a31eb3d1325dcc324fdd40694d2c82fe967dc8a039bd675608271121"
+        },
+        {
+          "module": "VaughtConjecture.Extension.CanonicalMultiScheme",
+          "line": 4261,
+          "sha256": "2be399353c3b3c3e15e21169893575e08bfb56b061927539cc2b2e9a519d1f7d"
+        },
+        {
+          "module": "VaughtConjecture.Extension.RankProfileScheme",
+          "line": 5070,
+          "sha256": "3bf2b8bd5d2e1c96384b01bca1c445dbce521cfca5026c1b1874de825319dc6b"
+        },
+        {
+          "module": "VaughtConjecture.Extension.SectionInterface",
+          "line": 5624,
+          "sha256": "d269c4305624b6da914dc8a84345624aa83e046efcf2948e212f6055979b2f9b"
+        },
+        {
+          "module": "VaughtConjecture.Extension.TowerProfileScheme",
+          "line": 5981,
+          "sha256": "e7d6176f86b6973913aa373f46f5cc6930e4e4484f4ccdcd75b0357ff17d8b03"
+        },
+        {
+          "module": "VaughtConjecture.Extension.TowerProfileCompletion",
+          "line": 6646,
+          "sha256": "69100f85451c08c83d2633b3664eea02df272ee47db11cffc6960053ce870fc8"
+        },
+        {
+          "module": "VaughtConjecture.Extension.MarkedCatalogueCompletion",
+          "line": 7501,
+          "sha256": "1e904c7c9a2d0f68ae7ccd48d53840fc030f07bb162c79d4927e0209abef27b9"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapReadingCatalogue",
+          "line": 8081,
+          "sha256": "788c61f1db97b5ebfa702e847492743d1a3a9c8b1c65edc9b77cb8b61ee160ba"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapMixedEntry",
+          "line": 8342,
+          "sha256": "c03c66d966d0d2727fbaa4e3522badc4cb6004b4a5afeb1178824505ca80e141"
+        }
+      ]
+    },
+    "AFKBatch.Gc07a484e1bf61": {
+      "modified": true,
+      "sha256": "dd96d472f463a029aa12bbfa12d09b330cdd91814160d7bd488bc67d94122905",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Extension.Basic",
+          "line": 17,
+          "sha256": "2cc6e8235ab48873fcb799def92e85b0921433a21306def28c02a5a178b45ce3"
+        },
+        {
+          "module": "VaughtConjecture.Extension.Gluing",
+          "line": 180,
+          "sha256": "d97137495309786a6c2d80b084a9e2ac268c13a4f4f14f0276ba9cdb5d1f25eb"
+        },
+        {
+          "module": "VaughtConjecture.Extension.Merge",
+          "line": 545,
+          "sha256": "fdecca866eceadffcc6cc6df63ab4143d427fea6ec7ba7e82856bdde47c0d035"
+        },
+        {
+          "module": "VaughtConjecture.Scheme.Transport",
+          "line": 788,
+          "sha256": "25449712a0241db01e63bcb64758bdcca16a1d4367250f88563f1574479fe58d"
+        },
+        {
+          "module": "VaughtConjecture.Stage.Scheme",
+          "line": 953,
+          "sha256": "3666d07de27fe8cbfb95a5113e3faf80e10a51905f7e2f579312ba2f55490a9e"
+        },
+        {
+          "module": "VaughtConjecture.Extension.CoatomScheme",
+          "line": 1536,
+          "sha256": "c2d844341509207ca130de4a610ec1adcf97cb37ab7991a40921fe402f674337"
+        },
+        {
+          "module": "VaughtConjecture.Extension.Coding",
+          "line": 2400,
+          "sha256": "f620bb33323f028cf23d5b5b99c27ac6a4a7879f27cba930ab3549cdf45926ea"
+        },
+        {
+          "module": "VaughtConjecture.Extension.CodedSection",
+          "line": 2876,
+          "sha256": "4dfa3743eec16d39d7fda68fb0848aa896cf001bf29ab6be7e7df3dd22aad3ea"
+        }
+      ]
+    },
+    "AFKBatch.Gd535b871c3fd8": {
+      "modified": true,
+      "sha256": "083adff7f7d8b195fc9f4bea4bf7f3af969fa37b2e6178cd8f304f38281b2746",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Extension.SectionTheorem",
+          "line": 13,
+          "sha256": "93525016a2aec97bedb426a7fcc934414cd8c61820069773b712b1926361b126"
+        },
+        {
+          "module": "VaughtConjecture.Extension.Encoders",
+          "line": 128,
+          "sha256": "fdca52db00a8a5e2cdd07d55b19a7cf83f67ff6228b964180a6bdb23887d91cf"
+        },
+        {
+          "module": "VaughtConjecture.Extension.FlattenedSource",
+          "line": 663,
+          "sha256": "3acc3d8c8c0af9812a44bb6ac4abbad69f54253b5eef499654cc40a50a0b40fd"
+        },
+        {
+          "module": "VaughtConjecture.Label.Band",
+          "line": 1039,
+          "sha256": "b40819a91f2e735efb74238656330c9bff844b37a62b5b0a65ba0574d5a1c1b3"
+        },
+        {
+          "module": "VaughtConjecture.Label.BlockCode",
+          "line": 1550,
+          "sha256": "8528c245b207f4e6459b60288099362685e67a0213c4f5c4eac845f0ce4c9fa0"
+        }
+      ]
+    },
+    "AFKBatch.Gdd578a1b86c7f": {
+      "modified": true,
+      "sha256": "6a351642ba7805a05cce4b50784157f79b830f524b1d3fd5e6b00cc32d3e4545",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Stage.MarkedCap",
+          "line": 12,
+          "sha256": "caa23e4e0f479d1c8df5c0b5f802d4efb58dac3dc503b0fb2a9a26557d6139b9"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.MarkedCap",
+          "line": 586,
+          "sha256": "27e6ef5735f7d5cfc8b489bf5c5512f851370147090495d05154087bf8824533"
+        },
+        {
+          "module": "VaughtConjecture.Extension.SmallArities",
+          "line": 915,
+          "sha256": "449ee106b76991a8f12207611b28c51397175141c817edf3d871c71118b8f9e8"
+        }
+      ]
+    },
+    "AFKBatch.Ge357fa8249fd0": {
+      "modified": true,
+      "sha256": "1db839f212ab4c7b3ff76e7b1f6b32942222b96ac501415abad81167f64cecba",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Continuation.H2OwnerOne",
+          "line": 17,
+          "sha256": "a06e57c0e4194f1da78571a3324bfa10b8de40541feb50cc9280e89ca8ae9dd1"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.H2GeneralOwner",
+          "line": 1416,
+          "sha256": "9c54277bd4f89fc08386032930edf63cfa91dcb6ffa1da34bbdcd81816c24a1f"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.H2OwnerAt",
+          "line": 1553,
+          "sha256": "c9bfe4f6d328e482cd274871c5a8e90145287b80e287330c8c45bed1d7c09019"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.H2OwnerGeneral",
+          "line": 1801,
+          "sha256": "62f808d9a0351dd29299ffeb7c4a970567db518d8a6cbae26cbf18ae044da0b6"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowStepTie",
+          "line": 2388,
+          "sha256": "a16401ad47718d62877805608a32bce30e747f177337f3c2dc768cdcfb2cc36a"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowDisplayLayer",
+          "line": 2966,
+          "sha256": "4b6c22ac720b438189c04f347387a4b9e3ffcb3d18e2bfa8ed43178a929f65de"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowDisplayReading",
+          "line": 3468,
+          "sha256": "62c42d138fdbfaf1afe502dd517040ba03d72db135a9444c74b9b00dba2b7af3"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowDisplaySeparator",
+          "line": 3812,
+          "sha256": "3a91229b983710271021d3663eb27b022078f141373f9532e02155a9b1154eb0"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowDisplayActual",
+          "line": 4073,
+          "sha256": "fa79c498fee623ce6676695f1565bde45f1abbeb40f3a4c4a3c4cafc6b3249b2"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowPaddingObstruction",
+          "line": 4366,
+          "sha256": "82bb15d8492bc20cb087dda5350d40b2ad928f3b946c86739cae8ad8b7fb96ad"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowPaddingLevel",
+          "line": 4538,
+          "sha256": "cb8f400647f71039f52eccd588868e37e4e73d998bdd553c7c5e9a574b60903c"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowStateLevel",
+          "line": 4916,
+          "sha256": "cf02dbc5184a437f7d4fd9940b32aa01c76813365bb009b35059fbc3bed10a6e"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowStateTower",
+          "line": 5590,
+          "sha256": "3f0c4ac1f5136c95ad991a0ba3f3e8cd2fe6476ea7bd8ec0a763fd00fdea8b6b"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowStateLift",
+          "line": 5977,
+          "sha256": "9c92cdfffe61170d7d171b7d52a25b889a58e330670a83949194c1c90adf79d1"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowStepLow",
+          "line": 6455,
+          "sha256": "dcdaaeeef9f90ab622cc03e38c2d50ded4718b240fdcc9f9c30b697981063029"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowStateStep",
+          "line": 6558,
+          "sha256": "b8ff0efbca8b80015e1500f52b60530f829c6d86e59c93313436453f1b8be8e2"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowStateStepBase",
+          "line": 6783,
+          "sha256": "707944c9efaf88353ccf290a9c5723b1c2593cb858d11922ca31b088362ac826"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowStateStepAbove",
+          "line": 7199,
+          "sha256": "4893a9bc9ba7e131a73388de8d7da95fd422ad62d568c794266eac009598262a"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowPaddedStep",
+          "line": 7530,
+          "sha256": "5abb85a091101524f813e436bd613259b0200bb1c0320a22953ff141ee30aaa6"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowPaddedTower",
+          "line": 7819,
+          "sha256": "cd615e37433b6f1e062493c1b92b9b033a0dbc0f26bce246db372dbcc4f93121"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowStateReading",
+          "line": 8320,
+          "sha256": "f35a4c5c14ba4af3261cee0b6c93401c7356ee5ee7a45d4d725b47f74735ace0"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowPaddedReading",
+          "line": 8520,
+          "sha256": "d7c7fe01053540c111def301e71203108f3538f473e4cdcb43cc412b1a0a5da4"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowFullGradeCatalogue",
+          "line": 8735,
+          "sha256": "f4bc74548e61fd8aac31f685333ad7c18b9adf171361ee3be7e63676c6861b4b"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowFullGradeStep",
+          "line": 9011,
+          "sha256": "0d733373a23b6f73a901d9cc3d4b013439b08d909fe4439a6e13018c6b57acc7"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowFullGradeDisplay",
+          "line": 9803,
+          "sha256": "ee011078903d61c75da521ff2abd0550efc0cbe9c0656e73e8da5d65a7dab1d8"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.MarkedCarrier",
+          "line": 10026,
+          "sha256": "6e5b75e83dd40fcd8a2ea53c070c7f5b79b2ed88dceb5e0f6e1b382cd0092290"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.MarkedCarrierAcquisition",
+          "line": 10553,
+          "sha256": "bc460c51430c5e513376c9f9d6b14a62461688eb62b831cee7c0b8715e812976"
+        },
+        {
+          "module": "VaughtConjecture.Stage.MarkedCapRelabel",
+          "line": 10916,
+          "sha256": "95d5d2bd0c701a581fca3e12c1c48bc3c81687d683841487a6abd9b37a044e9e"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapContextRelabel",
+          "line": 10990,
+          "sha256": "acd6cde1e946ce2308206b2f5058eeb7932da1cf7566cbe1bd8d3b9347a7820a"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.DeterminationRoute",
+          "line": 11077,
+          "sha256": "9aa88ba38e7f694acf508b67e2c3e0c4b68a75d4d821d0f5dd2c8813862786c0"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.SourceGapMarkedCapRoute",
+          "line": 11274,
+          "sha256": "cffd34375f465abf34964a83cc70e66b886144fc01d1e3c6345f671e97941b1d"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.SourceGapLastRoute",
+          "line": 11378,
+          "sha256": "eaf91de129ca624fac6e46f30dad3c5960ef1bf8d22d28907e4ef67aafd45db8"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.BoundedCoatomDetermination",
+          "line": 11548,
+          "sha256": "4d81ec8c57f744ab7684969691b85a12e1ef03871272a6da73422de2eb1a003b"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.LowDisplayRoute",
+          "line": 11777,
+          "sha256": "0606f4e48b8d4528df0047657f71f9776412f1566109172a83d28a137a79f099"
+        }
+      ]
+    },
+    "AFKBatch.Ge511a2af664c6": {
+      "modified": true,
+      "sha256": "fe44730cea873af5fd74e1b49fb8e93a62a97dac1a208268dfc36b3c40d2afeb",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Language.HullOperations",
+          "line": 18,
+          "sha256": "12cbfabbe397d5ba35df9b8ffe33a783b4d7dbe58f206abf5801f3684c3d783a"
+        },
+        {
+          "module": "VaughtConjecture.ClassicalLimit.Age",
+          "line": 833,
+          "sha256": "7853385496d6bf2cd85c7967ed4f3bb9ca1920fff3001b3dcb6b5a082666b32f"
+        },
+        {
+          "module": "VaughtConjecture.ClassicalLimit.Amalgamation",
+          "line": 1072,
+          "sha256": "857f797d11b84ae5334abff9ce85bb22af803e1dcc7f27db6db73fdb4ad8bfe5"
+        },
+        {
+          "module": "VaughtConjecture.ClassicalLimit.Reconstruction",
+          "line": 1342,
+          "sha256": "8ec61adf448e3edfd952c08cc783c6837ef337b1e304f9e23d12d0b720c8b6f9"
+        },
+        {
+          "module": "VaughtConjecture.ClassicalLimit.Receiving",
+          "line": 2025,
+          "sha256": "8f5d2b601504ce2796a912cb4ddbf884080d7c8551a203d69aea6b90e8c3ae53"
+        },
+        {
+          "module": "VaughtConjecture.ClassicalLimit.Modelhood",
+          "line": 2312,
+          "sha256": "0ef5d5a7191a55046df7ae04094b7de8d0ccaf110d64be246ed7f66257f84674"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.CapToModel",
+          "line": 2482,
+          "sha256": "6f7fef355103360430afbd39a91fe7e906dbf1a4cc6c700fde68515ddc601eb0"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ModelExpansionDomains",
+          "line": 2586,
+          "sha256": "d8e78db245b6d462fcdb7fdbbb3215648caf5833a1cbb2ff734536a56d611ebc"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.LowerBound",
+          "line": 2875,
+          "sha256": "dbf6d7f7d61800ca32a119a6eea440aefa342ccbfede2c304e19f182ee594d3f"
+        },
+        {
+          "module": "VaughtConjecture.ClassicalLimit.LegalAge",
+          "line": 3169,
+          "sha256": "8743c13f15119c39354ebcb9a29d7514ddec76769714247c8d9437b4e5f8a502"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.SameLevelMaximal",
+          "line": 3442,
+          "sha256": "37a589c07a9d93eef649dc82b83c4c6cd5b3b96303cc6c12ee0cd1c5589985b1"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.CoatomExtensionTheorem",
+          "line": 3667,
+          "sha256": "a7bf2901eb924eca8cf9bccfcf9bfe847e4d3cb28278d1bf9a6dc2480b680b0f"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.GrowthCarrierExistence",
+          "line": 3844,
+          "sha256": "b57203af327c04116ca92edd1ceb844c8f915b80479f1ade806593a63064b72f"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedLevelLift",
+          "line": 4034,
+          "sha256": "0d3fec499c067775980b7f3e8783fccb0a14d50002641bd17f20d3032411d4b1"
+        },
+        {
+          "module": "VaughtConjecture.Extension.ReplicatedAttachedLift",
+          "line": 4563,
+          "sha256": "e5cf4ec425a6ee2fd8a96458fe925185fd1f89399b1fb303d68a15e5b33209db"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedLevelChain",
+          "line": 5016,
+          "sha256": "67e16eef626ffccbc023f7ac418361caa8d0bdfd5e1c05409f0bd11bb29bd7a7"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedLevelBountiful",
+          "line": 5164,
+          "sha256": "863542698188340217b6da04658916730e339a899ff170b046af4ad26935747b"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedLevelMixedFacts",
+          "line": 5443,
+          "sha256": "80a7538f1a6828e9ed5c77383cf0a7d969ec520ce0398aab0e86841a4786238c"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.MirrorMixedCopies",
+          "line": 5868,
+          "sha256": "ee31176d462517320bcc03dc3f26374784fb35efc2bd8e8e43c307e0b7f423f3"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.MirrorMixedLadder",
+          "line": 6052,
+          "sha256": "cef931835802fb9246defd534dd80d50e5c4d5e2b6930f388718848f98eaa9b1"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.MirrorMixedDecode",
+          "line": 6197,
+          "sha256": "98fa9c712d3d88b3f81d455825b5b9898b5cce1a1f923d7ccdde0b5cd491f7a0"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.MirrorMixedLift",
+          "line": 6636,
+          "sha256": "ac6942c90092803c82dd2f9a2bc755ed218164e163051ed998f3a5477040e26d"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedLevelMixedLift",
+          "line": 7332,
+          "sha256": "87ff7e49af8892ff4e5df7ebdc647c442904c6ceb97c3fbc9e724b548d530ec1"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.LevelCarrier",
+          "line": 7762,
+          "sha256": "5b108806bd74aaea7c3969c8e627fa7518b008b63f6597504fbd5bba38657dde"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedLabel",
+          "line": 8208,
+          "sha256": "44d88af8a05caec7ba5652f62bfb467520f9cbbc281b37c2a17e1f0eacd85a83"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.SeedLevelChoice",
+          "line": 8372,
+          "sha256": "da3da6e5c87c04ff020169f65ba3dd1900239cd7cfc2c55772fb3244bad2046b"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.SeedLevelDonorLift",
+          "line": 8514,
+          "sha256": "476d9131644cefe05c0b60e83264e51924cad83970ba3738358c66d440e7726b"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReplicatedLevelBountifulTop",
+          "line": 8981,
+          "sha256": "b83cf3b2e7aec2ad39a1e647de3b91e04724bdc27e1fd589779af32025133f3e"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.SeedLevelTopFacts",
+          "line": 9161,
+          "sha256": "ce0d0f7d24f9668303a35e76eec6982db25379960d58f9e57a0104eabd698a68"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthStableRequests",
+          "line": 9420,
+          "sha256": "bf3f92ac444f0bf94f6621482a023c5bda0960e291332d2c6f7c806cdd902208"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapDoubling",
+          "line": 9702,
+          "sha256": "e087fcabbabc149d362e5c2516279877ce42fafafb97e9df6d7306ca04f7b69e"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapDoubledAmalgam",
+          "line": 10085,
+          "sha256": "31fa027cc5062eca55ce9abdf99f8c6b674dbf1bea88d16f5bb2751f963c98fd"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapDoubledCompletion",
+          "line": 10414,
+          "sha256": "be24b237fd8da6405c16880d77dba4dc87bea536a06f0b3e99f4648264d99253"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthTemplate",
+          "line": 10792,
+          "sha256": "798be69b535930308f330fdbbeebcf4e6116c1f43065d361e6ca9f90d091ee66"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.GrowthStableTemplate",
+          "line": 11159,
+          "sha256": "0139654ae05aaacf345f5571c3c16884911d694aece05f81203fe6f5f78cfa39"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.GrowthPadding",
+          "line": 11595,
+          "sha256": "1f4b94a605b2da9a0caf12f98606897e657e03b4bdb6e8824b7e8a02b611283b"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.ReceivingRoute",
+          "line": 11696,
+          "sha256": "cf8f66c5a8ada87b557e13619d35d0a69838b8cbe49bef3d4c8d340f8fa0e8fe"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.GrowthRoute",
+          "line": 12081,
+          "sha256": "c24e5bb8cda205b498e17b2b246530c3e20e66f88d091258b9e77ab4e104b443"
+        }
+      ]
+    },
+    "AFKBatch.Gede2e8602cda1": {
+      "modified": true,
+      "sha256": "0b379ea7097f0674250165ccea20f323afee21cb222229542cb0024606cd0bc3",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Extension.Tower",
+          "line": 27,
+          "sha256": "0aa1a8902e8d2a0fe9f52988d3497863ad6e84e36d460950fc5fcdf508e89934"
+        },
+        {
+          "module": "VaughtConjecture.Extension.TwoFaceLift",
+          "line": 1529,
+          "sha256": "d51a5c51abe6d29a66bdcbd8f7904b9408f2e6d7d0a8fc1f16f14c4eb7904fc2"
+        },
+        {
+          "module": "VaughtConjecture.Extension.BotKeeping",
+          "line": 1962,
+          "sha256": "6a8eb4b5da2b4b722194aa75ea2e69d3f42e752ae6e297618f02edc7c3ae4be1"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.TiedRootCapRootBottomBase",
+          "line": 2345,
+          "sha256": "cc9669786a32bca094e2b0f7b60d4472d4c4e78eeec62117cebb868962b1b99c"
+        },
+        {
+          "module": "VaughtConjecture.Extension.TowerSection",
+          "line": 2449,
+          "sha256": "ae627ff11bce38430b1f434990867db3781d9fd655abc03c664a764364fe6bfd"
+        },
+        {
+          "module": "VaughtConjecture.Extension.ProfileTower",
+          "line": 2725,
+          "sha256": "1cd03e9130631d49869ce58c734295c43437334a540a166a84412217fab7b9be"
+        },
+        {
+          "module": "VaughtConjecture.Extension.TowerCatalogueLayer",
+          "line": 3762,
+          "sha256": "188a6c6261c178d98056f3e9b8b7e8d7e7254bf1b184e9982594ac6e1e9080b1"
+        },
+        {
+          "module": "VaughtConjecture.Extension.ProfileTowerCompletion",
+          "line": 4700,
+          "sha256": "a44ce7666d60e44c5ed660d13036e1b0bb9cb57ab549a28b251a21599cc1bb05"
+        },
+        {
+          "module": "VaughtConjecture.Extension.ProfileBotKeeping",
+          "line": 5610,
+          "sha256": "7591dc15eadf7befbd17a8feb0f063562d3ec39bbd107dd8ae957e1c1a8064ba"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.TiedRootCapRootBottom",
+          "line": 5884,
+          "sha256": "1bd9a5acd3e25e8d4647a1de34444272514f8b1d7a93ed25663da9f74df40e6d"
+        },
+        {
+          "module": "VaughtConjecture.Realization.GrowthCarrier",
+          "line": 6143,
+          "sha256": "9bb21620716ee5bb49d09804dcb6535d6084e9bdfe19bd6d04a4ba50a2d67a75"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.Classification",
+          "line": 6427,
+          "sha256": "e6e3adb2cdc26a382636d596fea1eabcb01bfc4e70c91173a55ff169ece2f4dd"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.RestrictedHollow",
+          "line": 6656,
+          "sha256": "00125afe8fb13b9de6b5b3e94b4e0eee36ab0c73a99300892c4921aa7f33d27b"
+        },
+        {
+          "module": "VaughtConjecture.Counting.Domains",
+          "line": 6861,
+          "sha256": "76dbdf2a5e054f3f8dd71b7a71cd9219b95f94946342f8267d23eadfffbffc17"
+        },
+        {
+          "module": "VaughtConjecture.Comparison.GradedMatchingApplications",
+          "line": 6948,
+          "sha256": "25ff4290b02175d4af96e17ed0dac0f780f9543e44880d02f2f1282c427d03d7"
+        },
+        {
+          "module": "VaughtConjecture.Expansion.Agreement",
+          "line": 7400,
+          "sha256": "b7b833888a23a94c489bb90e17a65b010a04e67f00272452303c362f25a46558"
+        },
+        {
+          "module": "VaughtConjecture.Expansion.Domains",
+          "line": 7785,
+          "sha256": "b79dd72e125275bc2fc7d7db00162c45b7be14612e010dc913e80da3672120e0"
+        },
+        {
+          "module": "VaughtConjecture.Expansion.Losses",
+          "line": 7926,
+          "sha256": "4ddc4fdad61126f005996d50b00ed59d3761a2a8981132d18f8efbed4352865c"
+        },
+        {
+          "module": "VaughtConjecture.Expansion.ReceivingAgreement",
+          "line": 8192,
+          "sha256": "21131d2229138c315af7a0c13f842d09b2fd8d7c2f51d903a43bbeb32d20c2f0"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.Candidate",
+          "line": 8407,
+          "sha256": "7ca704b6774e04db7a4f923f173f6715c086379f8a9630e3753ec5df39491ec9"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.Continuation",
+          "line": 9278,
+          "sha256": "21edf34680c10129f0b7083a27699541fdc38ff3781937eded6ad767c1f611ca"
+        },
+        {
+          "module": "VaughtConjecture.Realization.Limit",
+          "line": 9556,
+          "sha256": "4c2d6747905c40bee6c913bb9a2beb1d839a31feb4598e54515a9a6e8c9d213f"
+        },
+        {
+          "module": "VaughtConjecture.Expansion.Uniqueness",
+          "line": 9955,
+          "sha256": "be644b07d17c1c53e4af057460455383c962bab4fbf3f84a6e633a7e3a6cd080"
+        },
+        {
+          "module": "VaughtConjecture.Expansion.UniquenessOfForcing",
+          "line": 10145,
+          "sha256": "d9dce4e2cb8bad0ed32f2c3f229442d6ac3bbfcf9a1105f3206ebae4f8effce4"
+        },
+        {
+          "module": "VaughtConjecture.Realization.ReceivingLimit",
+          "line": 10231,
+          "sha256": "4d7e62a36318ba83feb36febcc5c82d418fc1d9d7f103cc2e70f54394987259b"
+        },
+        {
+          "module": "VaughtConjecture.Expansion.ReceivingModels",
+          "line": 10424,
+          "sha256": "4ceb7e4949758b1a0d84a52318d8bef86fec1ef55c0066ee728eef6f4fa3d142"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.Scatteredness",
+          "line": 10776,
+          "sha256": "353a06bcff979a9c49d6f472691c5418d49695c9ae3e942782f4d924a9332c29"
+        },
+        {
+          "module": "VaughtConjecture.Counting.Filtration",
+          "line": 11002,
+          "sha256": "ce9b25e1ef40fd2a1bb3c4b48baacc85967bbe55385ba9cf71fc492645bdea29"
+        },
+        {
+          "module": "VaughtConjecture.Counting.Separation",
+          "line": 11411,
+          "sha256": "6ebb501e38b0711f35bfbda62f96136b7b75eb748abe91bab059cf1229d67288"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.Spectrum",
+          "line": 11726,
+          "sha256": "a7fb9799dafcc1401a40a03f7e5a7c8a6e84593f703bf74b7ece39abc547c92d"
+        }
+      ]
+    },
+    "AFKBatch.Gf010b9bf17348": {
+      "modified": true,
+      "sha256": "00d05c1d48ff7888710f9ac43eead3e7df218ea0c7675c4b4c139ff76b4836e7",
+      "sources": [
+        {
+          "module": "VaughtConjecture.MainTheorem.LowDisplayReadingRoute",
+          "line": 9,
+          "sha256": "2f4711e59c8faca3e7176ec8a3da6381db11894dadfaf7faaa119f433f5f0b49"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowStepLowRoute",
+          "line": 284,
+          "sha256": "885388ed509c0c9c54bd6994a611897304f703452a82a557901dca87345db4a6"
+        },
+        {
+          "module": "VaughtConjecture.Continuation.LowFullGradeAll",
+          "line": 376,
+          "sha256": "bfa288422f3da50d81b32f021aa384c6fe24cfc3bb936f5a867e1864c19d7e81"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.LowDisplayComposition",
+          "line": 493,
+          "sha256": "792424ae384ec45311d116d78eae235895b06d64ca690b8103c92636223d1f7d"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.LowPaddedRoute",
+          "line": 566,
+          "sha256": "f1424e41c5af30a5e6e857264602c2bc109ccbfcf763f1ad7be9bda7f303002f"
+        },
+        {
+          "module": "VaughtConjecture.MainTheorem.GrowthLevelRoute",
+          "line": 716,
+          "sha256": "f1deb64f7fbe7da6c0617aab580f253157890b160b5ef2211ce629f36cc57121"
+        }
+      ]
+    },
+    "AFKBatch.Gf4ea621f161c7": {
+      "modified": true,
+      "sha256": "beb8f1f610786414aba56438b88f8713c3e59a0ee8652d9e1865ae9bc2e166eb",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Stage.Bountiful",
+          "line": 15,
+          "sha256": "714daab10c7a8cbe9f0a2ba73a218a1d4557f4622da2269fcdd85a71db751052"
+        },
+        {
+          "module": "VaughtConjecture.Stage.Basic",
+          "line": 91,
+          "sha256": "0e39b9157e9b6b507911850332452fee557ab063aeb8cd3f0faebd9bfd8c7f00"
+        },
+        {
+          "module": "VaughtConjecture.Stage.Countable",
+          "line": 889,
+          "sha256": "135ce43be706313139afb2a652756d2b3d301ee50a769ba73e43c329c8173d2c"
+        },
+        {
+          "module": "VaughtConjecture.Stage.Legal",
+          "line": 981,
+          "sha256": "a9e2aa26b410be1105d29023905d6d5a38a87d3c632aa1328905f00a81ce1f30"
+        },
+        {
+          "module": "VaughtConjecture.Language.Basic",
+          "line": 1306,
+          "sha256": "a16a3fd5cdc08fbda5dd41996a762116a7e370efd69c7ca1942cdcedab786b3b"
+        },
+        {
+          "module": "VaughtConjecture.Realization.Families",
+          "line": 1434,
+          "sha256": "cd9202495fcb500a34718df67bb8aa1d31bb17d3ed75c55be56dd3979ee63962"
+        },
+        {
+          "module": "VaughtConjecture.Realization.Basic",
+          "line": 2155,
+          "sha256": "0ea1626dcc764e58e8b770d0fa545960eabab659221a9c5ef46ed75199cf6d8b"
+        },
+        {
+          "module": "VaughtConjecture.Realization.Hull",
+          "line": 2411,
+          "sha256": "fe2374aa2cc048a3f2b243c13082f4d6a250ccd57f976f5837f05f20952f8679"
+        },
+        {
+          "module": "VaughtConjecture.Realization.Transport",
+          "line": 2796,
+          "sha256": "18e4bed85999ded79fd87726a06b6f4870ad99473326ee88313bcfa799f53c81"
+        },
+        {
+          "module": "VaughtConjecture.Stage.TopFree",
+          "line": 3032,
+          "sha256": "c5ac536619d84147535b82ac9f0c3620b8b2eca57ff2b060a4c033c777f013c7"
+        },
+        {
+          "module": "VaughtConjecture.Realization.Model",
+          "line": 3101,
+          "sha256": "42d6d2ee24755151d9a22504cc93b5c7f29c5ea3583b2ab0d314373b85b453fe"
+        },
+        {
+          "module": "VaughtConjecture.Language.Structure",
+          "line": 3676,
+          "sha256": "a60911e42f7f79327628498673d54d2c5f6e6aa398925ba965fd75f7667a8a0d"
+        },
+        {
+          "module": "VaughtConjecture.Language.Sentence",
+          "line": 4000,
+          "sha256": "f344316c7c9b87bde27745b28d197841232685e77e0fc1d34d18d313170bbf35"
+        },
+        {
+          "module": "VaughtConjecture.Language.Satisfaction",
+          "line": 4505,
+          "sha256": "e14a4a76efb874d0351653cd5187fe6a773a3b03640710d259fae41e661ac69a"
+        },
+        {
+          "module": "VaughtConjecture.Language.Density",
+          "line": 4794,
+          "sha256": "dc8fa056632d490151fd61dccce7aaa9c30937c4e81f487771aa8fdf678cbe69"
+        }
+      ]
+    },
+    "VaughtConjecture.Continuation.SourceGapCoatomStep": {
+      "modified": true,
+      "sha256": "9c7fcef49e12d60f05d551b853ce28aa9b3907c6cd08bf82ff5ac1cad55a47e4",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapCoatomStep",
+          "line": 3,
+          "sha256": "e897ff12f353a5ab0976015367d98dacec7c37fa79a3e8a3eafe875d49e3bed2"
+        }
+      ]
+    },
+    "VaughtConjecture.Continuation.SourceGapDoubledReading": {
+      "modified": true,
+      "sha256": "cbf14e060479c1858eca998cc3c7474deb8a5561586d3b976caa75efec95091f",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapDoubledReading",
+          "line": 3,
+          "sha256": "a6f286ef62d1c9e82b3cd9759402a7147b406a722dfd805121ae8376d1d79181"
+        }
+      ]
+    },
+    "VaughtConjecture.Continuation.SourceGapTopReading": {
+      "modified": true,
+      "sha256": "5cecde2f1c65d500f181cc95c45c3dcc34e4de6239d2387c8ae5668b47457710",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Continuation.SourceGapTopReading",
+          "line": 3,
+          "sha256": "92306419943560a93a245d7fc29e3b69ba6c6366c459eec25f34c1cab510d75d"
+        }
+      ]
+    },
+    "VaughtConjecture.Extension.DeadCellStep": {
+      "modified": true,
+      "sha256": "0987dfdfde2cf478a4a28f5fc0bda5b5418c0411ba3e8ed17c19f11856bedab4",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Extension.DeadCellStep",
+          "line": 3,
+          "sha256": "0644c585a0c4a31f4d3da9c675e5b5b67ebeb808441f91e813d37b2cf7d4e52a"
+        }
+      ]
+    },
+    "VaughtConjecture.Extension.MultiLayerStep": {
+      "modified": true,
+      "sha256": "8f9b2fc869293347c26db59f83ebfcd7b61c04511b076f16ecb2642f279c0b92",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Extension.MultiLayerStep",
+          "line": 3,
+          "sha256": "8f73e1364fbabf96da55e2738930109808de9c2b9efdfa1b582d937f2a205aae"
+        }
+      ]
+    },
+    "VaughtConjecture.Extension.SmallArityOne": {
+      "modified": true,
+      "sha256": "a8ba4c858b6292f0165f6fdd51c26f1181615a852f52c5ca146cf10a7e9395fb",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Extension.SmallArityOne",
+          "line": 3,
+          "sha256": "4096a4ec8e9297786c4d6de545f16923e0f37da3f20d7cbe2791894cf63fdaf5"
+        }
+      ]
+    },
+    "VaughtConjecture.Geometry.ConvexGeometry": {
+      "modified": false,
+      "sha256": "c870ef452bf7adbc6e5ddaf1cad5326ffca2c32f7bb32aa54051d2d985a2d00f",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Geometry.ConvexGeometry",
+          "line": 1,
+          "sha256": "c870ef452bf7adbc6e5ddaf1cad5326ffca2c32f7bb32aa54051d2d985a2d00f"
+        }
+      ]
+    },
+    "VaughtConjecture.Geometry.Plan": {
+      "modified": false,
+      "sha256": "43e18078e16fc8dc8e56c3cfcb4c72fbc750f8ed1c4dd47d57e4172790486060",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Geometry.Plan",
+          "line": 1,
+          "sha256": "43e18078e16fc8dc8e56c3cfcb4c72fbc750f8ed1c4dd47d57e4172790486060"
+        }
+      ]
+    },
+    "VaughtConjecture.Label.Basic": {
+      "modified": false,
+      "sha256": "9be3973dd8fcec6acae3c5e3eae4e43174b11e4f548a215c07e9efc17bf3868a",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Label.Basic",
+          "line": 1,
+          "sha256": "9be3973dd8fcec6acae3c5e3eae4e43174b11e4f548a215c07e9efc17bf3868a"
+        }
+      ]
+    },
+    "VaughtConjecture.Label.BlockCompress": {
+      "modified": true,
+      "sha256": "09ef5a9622b09fbba62f5f82686ed6789dcdccbab7d2e1b42db58e5a3a751547",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Label.BlockCompress",
+          "line": 3,
+          "sha256": "051025d67e283de7866dca9887b0a26b9f752f3783fa2a981695dee2e799280b"
+        }
+      ]
+    },
+    "VaughtConjecture.Label.Cap": {
+      "modified": false,
+      "sha256": "7a35cac81c422916ce62ef5d7eb148301932f4b1d1e02e1485ade5a495e561d0",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Label.Cap",
+          "line": 1,
+          "sha256": "7a35cac81c422916ce62ef5d7eb148301932f4b1d1e02e1485ade5a495e561d0"
+        }
+      ]
+    },
+    "VaughtConjecture.Label.OrdinalVisibility": {
+      "modified": false,
+      "sha256": "1bd43e58c2414fd859a3b9f9bb040a98a7084516b11fded94d09cf15567b1a7f",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Label.OrdinalVisibility",
+          "line": 1,
+          "sha256": "1bd43e58c2414fd859a3b9f9bb040a98a7084516b11fded94d09cf15567b1a7f"
+        }
+      ]
+    },
+    "VaughtConjecture.Label.StepWitness": {
+      "modified": false,
+      "sha256": "e8fbd92e2ff77317953f11eeb0b01809847f8bd7d6e9b67fc5f04d9ba34d2aea",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Label.StepWitness",
+          "line": 1,
+          "sha256": "e8fbd92e2ff77317953f11eeb0b01809847f8bd7d6e9b67fc5f04d9ba34d2aea"
+        }
+      ]
+    },
+    "VaughtConjecture.Label.Transform": {
+      "modified": false,
+      "sha256": "a39d072bb990ec2d3f600fe944760193501de8252ebcc357e66eb09ea8c231f2",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Label.Transform",
+          "line": 1,
+          "sha256": "a39d072bb990ec2d3f600fe944760193501de8252ebcc357e66eb09ea8c231f2"
+        }
+      ]
+    },
+    "VaughtConjecture.Label.Visibility": {
+      "modified": false,
+      "sha256": "f465c50af65fbf90c45514a6c0012890134ab1a39ec1b7eb253f68a458fb3ba4",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Label.Visibility",
+          "line": 1,
+          "sha256": "f465c50af65fbf90c45514a6c0012890134ab1a39ec1b7eb253f68a458fb3ba4"
+        }
+      ]
+    },
+    "VaughtConjecture.Scheme.Bountiful": {
+      "modified": false,
+      "sha256": "34f10015e2c26fd64b8b95fbda65738b018a1258ae9cdfafc894cc8839a61937",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Scheme.Bountiful",
+          "line": 1,
+          "sha256": "34f10015e2c26fd64b8b95fbda65738b018a1258ae9cdfafc894cc8839a61937"
+        }
+      ]
+    },
+    "VaughtConjecture.Scheme.Cell": {
+      "modified": false,
+      "sha256": "4521d9fc1308dd6811200a683139d5aa5d9e2e529741e5f62104f6b40f3d7863",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Scheme.Cell",
+          "line": 1,
+          "sha256": "4521d9fc1308dd6811200a683139d5aa5d9e2e529741e5f62104f6b40f3d7863"
+        }
+      ]
+    },
+    "VaughtConjecture.Scheme.Row": {
+      "modified": false,
+      "sha256": "fafa891227e1a81a5f6f4ba1b5410447302fecd413008377cf1f749fd816545d",
+      "sources": [
+        {
+          "module": "VaughtConjecture.Scheme.Row",
+          "line": 1,
+          "sha256": "fafa891227e1a81a5f6f4ba1b5410447302fecd413008377cf1f749fd816545d"
+        }
+      ]
+    }
+  }
+}

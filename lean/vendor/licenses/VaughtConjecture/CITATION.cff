@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "To cite this formalization, please use the metadata below; for the mathematics, cite the preferred citation."
+type: software
+title: "Formalization of a counterexample to Vaught's conjecture for L_{ω₁ω}"
+abstract: >-
+  A Lean 4 proof that a sentence of the infinitary logic L_{ω₁ω}, in a countable relational
+  language, has exactly ℵ₁ countable models up to isomorphism and no perfect set of pairwise
+  non-isomorphic countable models. It is not a counterexample to the first-order Vaught
+  conjecture. It proves the stated theorem for its own sentence, following the construction of
+  the manuscript; it does not formalize every claim of the manuscript.
+# The mathematics is cited separately: preferred-citation below, the manuscript [AFK26].
+authors:
+  - family-names: Ackerman
+    given-names: Nathanael
+  - family-names: Freer
+    given-names: Cameron
+  - family-names: Knight
+    given-names: Robin
+repository-code: "https://github.com/cameronfreer/vaught-conjecture-counterexample"
+url: "https://github.com/cameronfreer/vaught-conjecture-counterexample"
+license: Apache-2.0
+version: "main-theorem-2026-10-11"
+commit: "b00bb878b12a1ef75b9aecf1ef5a1e6577645ff4"
+date-released: "2026-10-11"
+keywords:
+  - Lean 4
+  - Vaught's conjecture
+  - infinitary logic
+  - model theory
+  - "MSC 2020 03C15"
+  - "MSC 2020 03C75"
+  - "MSC 2020 03E15"
+preferred-citation:
+  type: unpublished
+  title: "A counterexample to Vaught's Conjecture for L_{ω₁ω}"
+  authors:
+    - family-names: Ackerman
+      given-names: Nathanael
+    - family-names: Freer
+      given-names: Cameron
+    - family-names: Knight
+      given-names: Robin
+  notes: Draft
+  year: 2026
