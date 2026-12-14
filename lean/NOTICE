@@ -1,0 +1,51 @@
+From an infinitary sentence to a complete first-order theory
+
+First-order transfer and application
+Copyright (c) 2026 Matthew Harrison-Trainor. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Matthew Harrison-Trainor
+
+Third-party attributions
+
+This project includes portions of the following Lean project, distributed
+under the Apache License, Version 2.0. The original notices remain in the
+source files. Its license is in vendor/licenses/VaughtConjecture/LICENSE.
+
+Vaught Conjecture Counterexample
+https://github.com/cameronfreer/vaught-conjecture-counterexample
+Copyright (c) 2026 Cameron Freer. All rights reserved.
+
+The infinitary result and Lean formalization are due to Nathanael Ackerman,
+Cameron Freer and Robin Knight.
+
+Paper
+A counterexample to Vaught's Conjecture for Lω₁,ω (2026)
+https://hexagonmath.org/2610.00188
+https://arxiv.org/abs/2610.15217
+
+Lean software
+Formalization of a counterexample to Vaught's conjecture for Lω₁ω (2026)
+https://github.com/cameronfreer/vaught-conjecture-counterexample
+The authors' software citation identifies release main-theorem-2026-10-11.
+The source adapted in this project is snapshot abcfb65.
+
+External dependencies downloaded by Lake
+
+Infinitary Logic in Lean 4, Cameron Freer
+https://github.com/cameronfreer/infinitary-logic
+
+Computable Model Theory, Cameron Freer
+https://github.com/cameronfreer/computable-model-theory
+
+TauCeti, The Tau Ceti contributors
+https://github.com/TauCetiProject/TauCeti
+
+Mathlib, The mathlib community
+https://github.com/leanprover-community/mathlib4
+
+The dependency revisions are in lake-manifest.json. Each dependency
+retains its own license and copyright notices.
+
+The changes to the sources for Lean 4.36.0 and the two adaptations of the
+AFK reference challenge are described in vendor/README.md. The source
+revisions and file mappings are listed in vendor/SOURCES.json.

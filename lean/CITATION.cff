@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software for the first-order transfer. For the infinitary result, also cite the paper and Lean formalization by Ackerman, Freer and Knight listed in REFERENCES.bib."
+type: software
+title: "From an infinitary sentence to a complete first-order theory"
+authors:
+  - family-names: Harrison-Trainor
+    given-names: Matthew
+version: "0.1.0"
+license: Apache-2.0

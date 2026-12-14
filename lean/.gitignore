@@ -1,0 +1,11 @@
+/.lake/
+/.direnv/
+/lean_packages/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.trace
+*.log
+.DS_Store
+Thumbs.db

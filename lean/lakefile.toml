@@ -1,0 +1,61 @@
+# Copyright (c) 2026 Matthew Harrison-Trainor. All rights reserved.
+# Released under Apache 2.0 license as described in the file LICENSE.
+# Authors: Matthew Harrison-Trainor
+
+name = "FinitaryTransfer"
+version = "0.1.0"
+license = "Apache-2.0"
+defaultTargets = ["VaughtSolution", "CheckVaught", "AFKCheck", "AFKPort"]
+
+allowNonModules = true
+leanOptions = { maxHeartbeats = 2000000 }
+moreLeanArgs = ["-j1"]
+
+# Resolve Mathlib first so its dependency revisions take precedence.
+[[require]]
+name = "InfinitaryLogic"
+git = "https://github.com/cameronfreer/infinitary-logic"
+rev = "004f63817589d1308c834d2511576bbb173b50ef"
+
+[[require]]
+name = "ComputableModelTheory"
+git = "https://github.com/cameronfreer/computable-model-theory"
+rev = "5d5f65cef1e47776f0e3e60b3bacfda507f00aed"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "330da7fe53677e67643acface66a2ed799c37088"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "AFKBatch"
+srcDir = "vendor"
+globs = ["AFKBatch.G000132e42d700", "AFKBatch.G00a8ce34eb7c1", "AFKBatch.G145c172bfe096", "AFKBatch.G2021fa9b6b506", "AFKBatch.G2fbf0719f4b32", "AFKBatch.G348036b02106f", "AFKBatch.G3b71da7504669", "AFKBatch.G6501b5f622da2", "AFKBatch.G6559a69895415", "AFKBatch.G6f38a7d00cc6d", "AFKBatch.G99a568bc99f5b", "AFKBatch.G9f2121f25062a", "AFKBatch.G9f744b0346994", "AFKBatch.Gc07a484e1bf61", "AFKBatch.Gd535b871c3fd8", "AFKBatch.Gdd578a1b86c7f", "AFKBatch.Ge357fa8249fd0", "AFKBatch.Ge511a2af664c6", "AFKBatch.Gede2e8602cda1", "AFKBatch.Gf010b9bf17348", "AFKBatch.Gf4ea621f161c7"]
+
+[[lean_lib]]
+name = "AFKPort"
+globs = ["AFKPort.Audit"]
+
+[[lean_lib]]
+name = "Transfer"
+
+[[lean_lib]]
+name = "VaughtConjecture"
+srcDir = "vendor"
+globs = ["VaughtConjecture.Continuation.SourceGapCoatomStep", "VaughtConjecture.Continuation.SourceGapDoubledReading", "VaughtConjecture.Continuation.SourceGapTopReading", "VaughtConjecture.Extension.DeadCellStep", "VaughtConjecture.Extension.MultiLayerStep", "VaughtConjecture.Extension.SmallArityOne", "VaughtConjecture.Geometry.ConvexGeometry", "VaughtConjecture.Geometry.Plan", "VaughtConjecture.Label.Basic", "VaughtConjecture.Label.BlockCompress", "VaughtConjecture.Label.Cap", "VaughtConjecture.Label.OrdinalVisibility", "VaughtConjecture.Label.StepWitness", "VaughtConjecture.Label.Transform", "VaughtConjecture.Label.Visibility", "VaughtConjecture.Scheme.Bountiful", "VaughtConjecture.Scheme.Cell", "VaughtConjecture.Scheme.Row"]
+
+[[lean_lib]]
+name = "VaughtSolution"
+globs = ["VaughtSolution"]
+
+[[lean_lib]]
+name = "AFKCheck"
+
+[[lean_lib]]
+name = "CheckVaught"
+globs = ["CheckVaught"]
